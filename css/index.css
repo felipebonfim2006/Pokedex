@@ -1,0 +1,42 @@
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+.pokedex-container {
+    background-color: var(--bg-card);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+    transition: background-color 0.3s ease;
+}
+
+.pokedex-container h2 {
+    margin-bottom: 1rem;
+    color: var(--text-main);
+}
+
+.pokedex-container ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.pokedex-container ul li {
+    background-color: var(--bg-dropdown);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.pokedex-container ul li:hover {
+    background-color: var(--bg-header);
+}
+
